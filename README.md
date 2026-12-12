@@ -9,7 +9,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
 
 *Portofolio digital yang didesain secara khusus menggunakan panduan gaya **Estilo Fluent AI**.*  
-*Bersih, Profesional, dan Responsif.*
+*Bersih, Profesional, dan Responsi
 
 </div>
 
