@@ -5,7 +5,7 @@
 
 [![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-website-one-xi.vercel.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5iii&logoColor=white)](#)lbhhhuuuuu
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3iookkk&logojjColor=white)](#)uuiuuu
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3iookkk&logojjColor=white)](#)uuiuuuijjj
 [![JavaScript](https://img.shields.io/badhiihhhge/JavaScript-F7DF1E?style=for-the-badge&l=javascript&logoColor=black)](jjuj#)
 
 *Portofolio digital yang didesain secara khusus menggunakan panduan gaya **Estilo Fluent AI**.*  
